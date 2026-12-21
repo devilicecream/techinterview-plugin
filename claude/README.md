@@ -1,13 +1,11 @@
 # TechInterview.live — Claude Plugin
 
-Connects Claude to your [TechInterview](https://techinterview.live) account so it can design interview questions, build multi-question challenges, and start live interview sessions for you.
+Lets Claude design interview questions, build multi-question challenges, and start live interview sessions in your [TechInterview](https://techinterview.live) account.
 
 ## What's included
 
 - The TechInterview tools: create and update questions and challenges, check your credits, and start live sessions.
 - The `grill-interview-architect` skill: before writing a question, Claude asks you a few sharp questions about the real failure modes and the signal you want, so you get a high-signal question instead of generic trivia.
-
-The first time Claude uses the tools, you will be asked to sign in to your TechInterview account in the browser.
 
 ## Usage
 

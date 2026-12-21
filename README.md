@@ -14,7 +14,7 @@ Also at the root:
 - `server.json`: MCP registry metadata for the remote server (`https://api.techinterview.live/mcp`). It is not a plugin.
 - `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`: marketplace listings that point at the `claude/` and `openai/` folders.
 
-See each provider's README for install steps and tool reference.
+See each provider's folder for details.
 
 ## License
 

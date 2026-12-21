@@ -10,7 +10,7 @@
       "name": "techinterview-live",
       "source": "./claude",
       "description": "Design high-signal coding & system design interview questions, build multi-question challenges, and launch live interview sessions on TechInterview.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "TechInterview.live",
         "email": "walter@techinterview.live"
