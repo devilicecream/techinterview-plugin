@@ -1,4 +1,4 @@
-# TechInterview.live — Claude Plugin
+# TechInterview.live for Claude
 
 Lets Claude design interview questions, build multi-question challenges, and start live interview sessions in your [TechInterview](https://techinterview.live) account.
 
