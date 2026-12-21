@@ -1,10 +1,10 @@
 {
   "name": "techinterview-live",
-  "displayName": "techinterview.live",
-  "version": "1.0.0",
-  "description": "Design high-signal coding & system design interview questions, build multi-question challenges, and launch live interview sessions on techinterview.live.",
+  "displayName": "TechInterview",
+  "version": "1.0.1",
+  "description": "Design high-signal coding & system design interview questions, build multi-question challenges, and launch live interview sessions on TechInterview.",
   "author": {
-    "name": "TechInterview.live",
+    "name": "TechInterview",
     "email": "walter@techinterview.live",
     "url": "https://techinterview.live"
   },
@@ -19,9 +19,7 @@
     "engineering-manager",
     "system-design",
     "excalidraw",
-    "coding-interview",
-    "mcp"
+    "coding-interview"
   ],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills/"
 }
